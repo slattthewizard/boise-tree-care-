@@ -791,7 +791,8 @@
   },
   {
     "draft": "drafts/fire-damaged-trees-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-01T04:20:25.730187Z"
   },
   {
     "draft": "drafts/should-you-seal-tree-pruning-cuts-2026-11-23.md",
