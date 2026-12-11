@@ -836,7 +836,8 @@
   },
   {
     "draft": "drafts/linden-tree-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T06:52:42.386862Z"
   },
   {
     "draft": "drafts/black-locust-tree-2026-11-23.md",
