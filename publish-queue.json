@@ -846,7 +846,8 @@
   },
   {
     "draft": "drafts/crabapple-tree-care-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-13T05:26:41.045230Z"
   },
   {
     "draft": "drafts/ginkgo-tree-2026-11-23.md",
